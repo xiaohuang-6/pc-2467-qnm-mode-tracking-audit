@@ -1,0 +1,78 @@
+{
+  "id": "PC-002467",
+  "no": 2467,
+  "title": "Higher-mode quasinormal frequencies of rapidly rotating black holes at finite modified-gravity coupling",
+  "summary": "Choose a theory with a well-defined coupled linear perturbation problem for an asymptotically flat, stationary rotating black hole that is Petrov type I, such as…",
+  "statement": "Choose a theory with a well-defined coupled linear perturbation problem for an asymptotically flat, stationary rotating black hole that is Petrov type I, such as shift-symmetric Einstein–scalar–Gauss–Bonnet gravity. On a specified regular black-hole branch, compute complex quasinormal frequencies by imposing ingoing behavior at the future horizon and outgoing behavior at infinity. Track selected higher multipoles and overtones, labelled by continuation from the Kerr limit when possible, over a rapid-rotation interval in the branch's domain of existence. Resolve the coupled metric and extra-field equations at finite coupling and demonstrate convergence of the real frequencies and damping rates. Finite-coupling results for selected fundamental modes in two Gauss–Bonnet models provide benchmarks.",
+  "field": "gravitation",
+  "sub": "black-holes-uniqueness-and-stability",
+  "also": [
+    "astrophysics",
+    "mathematical_physics"
+  ],
+  "tags": [
+    "quasinormal modes",
+    "modified gravity",
+    "Petrov-type I black holes",
+    "Einstein-scalar-Gauss-Bonnet",
+    "dynamical Chern-Simons",
+    "spectral methods"
+  ],
+  "type": "computational_prediction",
+  "status": "partially_resolved",
+  "recently_solved": false,
+  "year": 2023,
+  "evidence": "E2",
+  "tier": "research_frontier",
+  "checked": "2026-12-01",
+  "sources": [
+    {
+      "title": "Waveform Modelling for the Laser Interferometer Space Antenna",
+      "venue": "Living Rev Relativ 28, 9 (2025)",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2311.01300",
+      "role": "posed"
+    },
+    {
+      "venue": "Phys. Rev. Lett. 133, 181401 (2024)",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2405.12280",
+      "role": "progress"
+    },
+    {
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2407.20760",
+      "role": "progress"
+    },
+    {
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2412.09377",
+      "role": "progress"
+    },
+    {
+      "venue": "Phys. Rev. Lett. 136, 021401 (2026)",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2509.07061",
+      "role": "progress"
+    }
+  ],
+  "verification": "expert",
+  "settled": [
+    {
+      "text": "Chung and Yunes (2024) developed the spectral METRICS formalism to compute leading-order-in-coupling quasinormal frequencies and damping times of spinning black holes at any subextremal spin without separability, demonstrated in scalar-Gauss-Bonnet gravity.",
+      "url": "https://arxiv.org/abs/2405.12280",
+      "locator": "Abstract"
+    },
+    {
+      "text": "A 2025 study computed the fundamental l = 2 and l = 3 quasinormal modes for M_z = 2, capturing all mode types in the modified-gravity theory analyzed.",
+      "url": "https://arxiv.org/abs/2412.09377",
+      "locator": "Sec. 5"
+    },
+    {
+      "text": "Lam, Chung, and Yunes (2026) constructed closed-form analytic spectral background metrics for spinning black holes in scalar-Gauss-Bonnet, dynamical Chern-Simons, and axidilaton gravity to better than 10⁻⁸ accuracy for a/M < 0.99 at leading EFT order, excluding nonperturbative scalarized solutions.",
+      "url": "https://arxiv.org/abs/2509.07061",
+      "locator": "Abstract, Footnote 1"
+    }
+  ],
+  "still_open": "In a modified gravity theory with well-defined coupled linear perturbations on a regular Petrov type I stationary rotating black-hole branch (e.g., shift-symmetric EsGB), solve the coupled metric and extra-field equations at finite coupling over rapid rotation for converged real frequencies and damping rates of higher multipoles and overtones."
+}

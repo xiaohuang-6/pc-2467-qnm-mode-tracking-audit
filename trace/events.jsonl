@@ -1,0 +1,10 @@
+{"step": 1, "phase": "intake", "action": "check_existing_issues", "target": "OpenRSI-Foundation/physics-commons", "outcome": "zero_prior_xiaohuang6_issues; issue #707 closed not-accepted"}
+{"step": 2, "phase": "intake", "action": "fetch_problem_and_arxiv_sources", "targets": ["PC-002467", "2311.01300", "2405.12280", "2407.20760", "2412.09377", "2509.07061"], "outcome": "ok_latex_eprints_inspected"}
+{"step": 3, "phase": "archive", "action": "lossless_gzip_and_sha256_manifest", "rows": 8192, "outcome": "7_files_verified_scheduler_logs_omitted"}
+{"step": 4, "phase": "theory", "action": "prove_thm1_exact_ep_factorization_and_areas", "diabolic": "(16/55,11/20)", "areas": ["5/22", "5/11", "139/220", "41/55"], "outcome": "ok"}
+{"step": 5, "phase": "repair", "action": "write_portable_cpp17_solve_fixed", "flags": "-O3 -std=c++17 -Wall -Wextra -Wpedantic -Werror", "outcome": "zero_warnings"}
+{"step": 6, "phase": "compute", "action": "run_audit_scan_witness_offload_cpu", "rows": 8192, "D_gt_1e3": 1847, "c_bug_lowered": 3640, "tr32_fail": 278, "outcome": "ok_part1_73.85s"}
+{"step": 7, "phase": "certify", "action": "arb_90dps_homotopy_and_witnesses", "homotopy_checks": "16/16", "max_diff_ub": "9.485e-91", "discovery": "same_side_two_ep_boost_flips_tr8192_at_8090911_20000000", "outcome": "ok_part2_1.15s"}
+{"step": 8, "phase": "compute", "action": "leaver_1985_kerr_qnm_continuation", "modes": 12, "max_spin": "0.998", "bug_caught": "l2m2n2_jump_to_n3_fixed_with_substeps_and_guard", "max_cf_res": "8.310e-41", "max_conv_2x": "1.322e-14", "issue707_diffs": ["4.510e-08", "1.360e-09"], "outcome": "ok_part3_236.11s"}
+{"step": 9, "phase": "audit", "action": "thm4_z2_parity_and_arxiv_reconciliation", "const_checks": 60, "max_const_diff": "1.661e-04", "odd_fit_entries": 66, "isospec_breaks": 4, "typos": 7, "outcome": "ok_part4_0.02s"}
+{"step": 10, "phase": "verify", "action": "run_verify_manifest_tamper_leak_checks", "gates": 7, "outcome": "pending_execution"}

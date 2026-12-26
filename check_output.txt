@@ -1,0 +1,9 @@
+GATE 1 [MANIFEST]: PASS (20 files verified)
+GATE 2 [ARCHIVE]: PASS (7 archived entries verified)
+GATE 3 [SOLVER_REPLAY]: PASS (8192/8192 rows, D>1e-3=1847, c_bug_lowered=3640, nn8192_fail=0, max_p_err=6.838e-12)
+GATE 4 [THMS_1_2]: PASS (4 exact areas, 16/16 Arb homotopy, nn8192_witness err=0.0951, tr8192_err<8.5e-91, two_ep=yes)
+GATE 5 [KERR_LEAVER]: PASS (12 modes, 7 80-dps checks, max_rad=4.45e-29, max_ang=2.16e-29)
+GATE 6 [PARITY_LIT]: PASS (60 intercepts checked, max_diff=0.000166, odd_entries=66, typos=7)
+GATE 7 [DOCS_SUMMARY]: PASS (3 markdown files balanced $, summary.json valid)
+SUMMARY_JSON={"archived_c_bug_lowered": 3640, "archived_d_gt_1e3": 1847, "archived_max_c_bug_drop": "6.637e-16", "archived_max_gap_disc_8192": "4.775e-05", "archived_max_p_err_vs_exact": "6.838e-12", "archived_nn8192_fail": 0, "archived_rows": 8192, "archived_tr32_fail": 278, "claim_type": "partial_result", "issue707_a0676_221_diff": "4.510e-08", "issue707_a0676_440_diff": "1.360e-09", "kerr_leaver_80d_checks": 7, "kerr_leaver_max_cf_res": "8.310e-41", "kerr_leaver_max_conv_2x": "1.322e-14", "kerr_leaver_modes": 12, "lit_2412_const_checks": 60, "lit_2412_isospec_breaks": 4, "lit_2412_max_const_diff": "1.661e-04", "lit_2412_odd_fit_entries": 66, "lit_upstream_typos": 7, "problem": "PC-002467", "tamper_tests_rejected": "14/14", "thm1_diabolic_point": "(16/55, 11/20)", "thm1_exact_swap_areas": "5/22,5/11,139/220,41/55", "thm1_homotopy_checks": "16/16", "thm1_max_homotopy_ub": "9.485e-91", "thm2_nn8192_only_u": "8090913/20000000", "thm2_tr8192_also_fails_u": "8090911/20000000", "thm2_two_ep_tr32_u": "44511/110000"}
+VERIFICATION: PASS

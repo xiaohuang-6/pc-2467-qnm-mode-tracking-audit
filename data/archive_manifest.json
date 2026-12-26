@@ -1,0 +1,53 @@
+{
+  "files": {
+    "README.md": {
+      "bytes": 944,
+      "gzip": false,
+      "sha256": "2ce342b8eace5b785fa587585ab3a1eba1a7ef637bad03e76649463be226a3e0"
+    },
+    "problem.json": {
+      "bytes": 3934,
+      "gzip": false,
+      "sha256": "ed4661dfaa541006fa55b820c23dd6ba713ebd81f342c48553010b5f45f8b6d6"
+    },
+    "results_0.json.gz": {
+      "gz_bytes": 70402,
+      "gz_sha256": "e7f4f8bab51c4a6333a43f5462175a73eeef78407c42c672bda2a58da90e0fb7",
+      "gzip": true,
+      "uncompressed_bytes": 184666,
+      "uncompressed_sha256": "18d1ad41055c4f88c56d5d09ac48df5b89ee415cb610ca9a1a69248aac718721"
+    },
+    "results_1.json.gz": {
+      "gz_bytes": 68937,
+      "gz_sha256": "92ad3cb5f272dca676c147a8a8a60594b09de598e967386ce6d8c3629737fdc6",
+      "gzip": true,
+      "uncompressed_bytes": 177013,
+      "uncompressed_sha256": "a9ac37123ab1f5d74a690ed72e92a994f8ce6dbba27ddca852a353a715d37604"
+    },
+    "results_2.json.gz": {
+      "gz_bytes": 67951,
+      "gz_sha256": "9271012e20d4e26636b6fe83154c3123db62378abaddb52b9a5a3e8706ddd852",
+      "gzip": true,
+      "uncompressed_bytes": 175616,
+      "uncompressed_sha256": "b3757ac8715eef2737e39e7070c979fb5270610412bbf224ccde1012598c4e1e"
+    },
+    "results_3.json.gz": {
+      "gz_bytes": 67832,
+      "gz_sha256": "43bd9439be1917920d534c4454d4fd44995b7bc315582eea03fd342efc7123e8",
+      "gzip": true,
+      "uncompressed_bytes": 170526,
+      "uncompressed_sha256": "69e9ee05c36f14d405b467ef5fa8f82e9b4c8e29c684ffe08cb4daa7a080617f"
+    },
+    "solve.cpp": {
+      "bytes": 2165,
+      "gzip": false,
+      "sha256": "514ff33c035be50350d5e37637f3af70231b97044872d27bed83248b02ea7fbd"
+    }
+  },
+  "original_run_metadata": {
+    "binary_invocation": "./solve 2467 <task> results_<task>.json",
+    "note": "Original Slurm submission script and raw scheduler logs omitted to avoid publishing cluster account/path metadata.",
+    "scheduler": "Slurm array 0-3 (1 node, 128 CPU threads per task, wall limit 01:00:00, OpenMP spread)"
+  },
+  "problem": "PC-002467"
+}

@@ -1,0 +1,1227 @@
+{
+  "cmp_2405_vs_2412": [
+    {
+      "2405_axial": [
+        0.055241,
+        0.006867
+      ],
+      "2405_polar": [
+        -0.215202,
+        -0.073409
+      ],
+      "2412_axial_Cxi2": [
+        0.068387,
+        0.0
+      ],
+      "2412_axial_shift_over_xi2_at_0.05": [
+        0.065606,
+        0.006587
+      ],
+      "2412_polar_Cxi2": [
+        -0.23993,
+        0.0
+      ],
+      "2412_polar_shift_over_xi2_at_0.05": [
+        -0.227659,
+        -0.072204
+      ],
+      "a": 0.0
+    },
+    {
+      "2405_axial": [
+        0.087634,
+        0.015648
+      ],
+      "2405_polar": [
+        -0.306678,
+        -0.058048
+      ],
+      "2412_axial_Cxi2": [
+        0.0,
+        0.0
+      ],
+      "2412_axial_shift_over_xi2_at_0.05": [
+        0.108613,
+        0.017468
+      ],
+      "2412_polar_Cxi2": [
+        -0.30116,
+        0.0
+      ],
+      "2412_polar_shift_over_xi2_at_0.05": [
+        -0.297187,
+        -0.055435
+      ],
+      "a": 0.2
+    },
+    {
+      "2405_axial": [
+        0.130642,
+        -0.005003
+      ],
+      "2405_polar": [
+        -0.410985,
+        0.005606
+      ],
+      "2412_axial_Cxi2": [
+        0.12943,
+        -0.01892
+      ],
+      "2412_axial_shift_over_xi2_at_0.05": [
+        0.132328,
+        -0.011246
+      ],
+      "2412_polar_Cxi2": [
+        -0.43093,
+        0.0
+      ],
+      "2412_polar_shift_over_xi2_at_0.05": [
+        -0.420336,
+        0.006981
+      ],
+      "a": 0.4
+    },
+    {
+      "2405_axial": [
+        0.137545,
+        -0.0725
+      ],
+      "2405_polar": [
+        -0.53125,
+        0.110209
+      ],
+      "2412_axial_Cxi2": [
+        0.13728,
+        -0.15513
+      ],
+      "2412_axial_shift_over_xi2_at_0.05": [
+        0.13728,
+        -0.108881
+      ],
+      "2412_polar_Cxi2": [
+        -0.80871,
+        0.13921
+      ],
+      "2412_polar_shift_over_xi2_at_0.05": [
+        -0.629625,
+        0.111253
+      ],
+      "a": 0.6
+    },
+    {
+      "2405_axial": [
+        -0.075155,
+        -0.178816
+      ],
+      "2405_polar": [
+        -0.792509,
+        0.156603
+      ],
+      "2412_axial_Cxi2": [
+        0.0,
+        0.0
+      ],
+      "2412_axial_shift_over_xi2_at_0.05": [
+        -0.106189,
+        -0.216765
+      ],
+      "2412_polar_Cxi2": [
+        -1.23231,
+        -0.38365
+      ],
+      "2412_polar_shift_over_xi2_at_0.05": [
+        -0.480852,
+        0.085521
+      ],
+      "a": 0.8
+    }
+  ],
+  "const_comparison_60": [
+    {
+      "abs_diff": 1.6844180418251753e-06,
+      "diff": -1.6844180418251753e-06,
+      "exact_kerr": 0.3736716844,
+      "j": 0.0,
+      "mode": "$l=2$, axial",
+      "part": "re",
+      "published_const": 0.37367
+    },
+    {
+      "abs_diff": 1.6844180418251753e-06,
+      "diff": -1.6844180418251753e-06,
+      "exact_kerr": 0.3736716844,
+      "j": 0.0,
+      "mode": "$l=2$, polar",
+      "part": "re",
+      "published_const": 0.37367
+    },
+    {
+      "abs_diff": 3.2884374900898905e-06,
+      "diff": -3.2884374900898905e-06,
+      "exact_kerr": 0.5994432884,
+      "j": 0.0,
+      "mode": "$l=3$, axial",
+      "part": "re",
+      "published_const": 0.59944
+    },
+    {
+      "abs_diff": 3.2884374900898905e-06,
+      "diff": -3.2884374900898905e-06,
+      "exact_kerr": 0.5994432884,
+      "j": 0.0,
+      "mode": "$l=3$, polar",
+      "part": "re",
+      "published_const": 0.59944
+    },
+    {
+      "abs_diff": 0.00016612778928704053,
+      "diff": 0.00016612778928704053,
+      "exact_kerr": 0.4836438722,
+      "j": 0.0,
+      "mode": "$l=2$, scalar",
+      "part": "re",
+      "published_const": 0.48381
+    },
+    {
+      "abs_diff": 7.623253662059071e-05,
+      "diff": -7.623253662059071e-05,
+      "exact_kerr": 0.6753662325,
+      "j": 0.0,
+      "mode": "$l=3$, scalar",
+      "part": "re",
+      "published_const": 0.67529
+    },
+    {
+      "abs_diff": 3.156889357008863e-07,
+      "diff": 3.156889357008863e-07,
+      "exact_kerr": -0.0889623157,
+      "j": 0.0,
+      "mode": "$l=2$, axial",
+      "part": "im",
+      "published_const": -0.088962
+    },
+    {
+      "abs_diff": 3.156889357008863e-07,
+      "diff": 3.156889357008863e-07,
+      "exact_kerr": -0.0889623157,
+      "j": 0.0,
+      "mode": "$l=2$, polar",
+      "part": "im",
+      "published_const": -0.088962
+    },
+    {
+      "abs_diff": 4.79449476092908e-08,
+      "diff": 4.79449476092908e-08,
+      "exact_kerr": -0.0927030479,
+      "j": 0.0,
+      "mode": "$l=3$, axial",
+      "part": "im",
+      "published_const": -0.092703
+    },
+    {
+      "abs_diff": 4.79449476092908e-08,
+      "diff": 4.79449476092908e-08,
+      "exact_kerr": -0.0927030479,
+      "j": 0.0,
+      "mode": "$l=3$, polar",
+      "part": "im",
+      "published_const": -0.092703
+    },
+    {
+      "abs_diff": 1.0224021712135212e-05,
+      "diff": -1.0224021712135212e-05,
+      "exact_kerr": -0.096758776,
+      "j": 0.0,
+      "mode": "$l=2$, scalar",
+      "part": "im",
+      "published_const": -0.096769
+    },
+    {
+      "abs_diff": 3.7372265990417985e-05,
+      "diff": -3.7372265990417985e-05,
+      "exact_kerr": -0.0964996277,
+      "j": 0.0,
+      "mode": "$l=3$, scalar",
+      "part": "im",
+      "published_const": -0.096537
+    },
+    {
+      "abs_diff": 4.675752344474038e-06,
+      "diff": 4.675752344474038e-06,
+      "exact_kerr": 0.4021453242,
+      "j": 0.2,
+      "mode": "$l=2$, axial",
+      "part": "re",
+      "published_const": 0.40215
+    },
+    {
+      "abs_diff": 4.675752344474038e-06,
+      "diff": 4.675752344474038e-06,
+      "exact_kerr": 0.4021453242,
+      "j": 0.2,
+      "mode": "$l=2$, polar",
+      "part": "re",
+      "published_const": 0.40215
+    },
+    {
+      "abs_diff": 5.849647405942182e-05,
+      "diff": -5.849647405942182e-05,
+      "exact_kerr": 0.6297384965,
+      "j": 0.2,
+      "mode": "$l=3$, axial",
+      "part": "re",
+      "published_const": 0.62968
+    },
+    {
+      "abs_diff": 5.849647405942182e-05,
+      "diff": -5.849647405942182e-05,
+      "exact_kerr": 0.6297384965,
+      "j": 0.2,
+      "mode": "$l=3$, polar",
+      "part": "re",
+      "published_const": 0.62968
+    },
+    {
+      "abs_diff": 5.82848720842577e-07,
+      "diff": -5.82848720842577e-07,
+      "exact_kerr": 0.5171205828,
+      "j": 0.2,
+      "mode": "$l=2$, scalar",
+      "part": "re",
+      "published_const": 0.51712
+    },
+    {
+      "abs_diff": 4.7564328149451995e-06,
+      "diff": -4.7564328149451995e-06,
+      "exact_kerr": 0.7085847564,
+      "j": 0.2,
+      "mode": "$l=3$, scalar",
+      "part": "re",
+      "published_const": 0.70858
+    },
+    {
+      "abs_diff": 1.662076030140014e-07,
+      "diff": 1.662076030140014e-07,
+      "exact_kerr": -0.0883111662,
+      "j": 0.2,
+      "mode": "$l=2$, axial",
+      "part": "im",
+      "published_const": -0.088311
+    },
+    {
+      "abs_diff": 1.1662076030150015e-06,
+      "diff": 1.1662076030150015e-06,
+      "exact_kerr": -0.0883111662,
+      "j": 0.2,
+      "mode": "$l=2$, polar",
+      "part": "im",
+      "published_const": -0.08831
+    },
+    {
+      "abs_diff": 2.6247875975493606e-07,
+      "diff": 2.6247875975493606e-07,
+      "exact_kerr": -0.0921242625,
+      "j": 0.2,
+      "mode": "$l=3$, axial",
+      "part": "im",
+      "published_const": -0.092124
+    },
+    {
+      "abs_diff": 2.6247875975493606e-07,
+      "diff": 2.6247875975493606e-07,
+      "exact_kerr": -0.0921242625,
+      "j": 0.2,
+      "mode": "$l=3$, polar",
+      "part": "im",
+      "published_const": -0.092124
+    },
+    {
+      "abs_diff": 1.7320356669736636e-07,
+      "diff": 1.7320356669736636e-07,
+      "exact_kerr": -0.0963821732,
+      "j": 0.2,
+      "mode": "$l=2$, scalar",
+      "part": "im",
+      "published_const": -0.096382
+    },
+    {
+      "abs_diff": 1.1090498205912347e-06,
+      "diff": -1.1090498205912347e-06,
+      "exact_kerr": -0.096149891,
+      "j": 0.2,
+      "mode": "$l=3$, scalar",
+      "part": "im",
+      "published_const": -0.096151
+    },
+    {
+      "abs_diff": 1.9217353871558984e-06,
+      "diff": -1.9217353871558984e-06,
+      "exact_kerr": 0.4398419217,
+      "j": 0.4,
+      "mode": "$l=2$, axial",
+      "part": "re",
+      "published_const": 0.43984
+    },
+    {
+      "abs_diff": 1.9217353871558984e-06,
+      "diff": -1.9217353871558984e-06,
+      "exact_kerr": 0.4398419217,
+      "j": 0.4,
+      "mode": "$l=2$, polar",
+      "part": "re",
+      "published_const": 0.43984
+    },
+    {
+      "abs_diff": 1.488712194963604e-06,
+      "diff": 1.488712194963604e-06,
+      "exact_kerr": 0.6689185113,
+      "j": 0.4,
+      "mode": "$l=3$, axial",
+      "part": "re",
+      "published_const": 0.66892
+    },
+    {
+      "abs_diff": 1.488712194963604e-06,
+      "diff": 1.488712194963604e-06,
+      "exact_kerr": 0.6689185113,
+      "j": 0.4,
+      "mode": "$l=3$, polar",
+      "part": "re",
+      "published_const": 0.66892
+    },
+    {
+      "abs_diff": 0.00014695102664874504,
+      "diff": -0.00014695102664874504,
+      "exact_kerr": 0.559646951,
+      "j": 0.4,
+      "mode": "$l=2$, scalar",
+      "part": "re",
+      "published_const": 0.5595
+    },
+    {
+      "abs_diff": 4.7996256310467444e-06,
+      "diff": -4.7996256310467444e-06,
+      "exact_kerr": 0.7505247996,
+      "j": 0.4,
+      "mode": "$l=3$, scalar",
+      "part": "re",
+      "published_const": 0.75052
+    },
+    {
+      "abs_diff": 3.7970601635128887e-08,
+      "diff": -3.7970601635128887e-08,
+      "exact_kerr": -0.086881962,
+      "j": 0.4,
+      "mode": "$l=2$, axial",
+      "part": "im",
+      "published_const": -0.086882
+    },
+    {
+      "abs_diff": 2.2962029398360118e-05,
+      "diff": 2.2962029398360118e-05,
+      "exact_kerr": -0.086881962,
+      "j": 0.4,
+      "mode": "$l=2$, polar",
+      "part": "im",
+      "published_const": -0.086859
+    },
+    {
+      "abs_diff": 2.9136261878170977e-07,
+      "diff": 2.9136261878170977e-07,
+      "exact_kerr": -0.0906202914,
+      "j": 0.4,
+      "mode": "$l=3$, axial",
+      "part": "im",
+      "published_const": -0.09062
+    },
+    {
+      "abs_diff": 2.9136261878170977e-07,
+      "diff": 2.9136261878170977e-07,
+      "exact_kerr": -0.0906202914,
+      "j": 0.4,
+      "mode": "$l=3$, polar",
+      "part": "im",
+      "published_const": -0.09062
+    },
+    {
+      "abs_diff": 1.8153234949760955e-05,
+      "diff": 1.8153234949760955e-05,
+      "exact_kerr": -0.0949311532,
+      "j": 0.4,
+      "mode": "$l=2$, scalar",
+      "part": "im",
+      "published_const": -0.094913
+    },
+    {
+      "abs_diff": 5.081239688994876e-06,
+      "diff": -5.081239688994876e-06,
+      "exact_kerr": -0.0948069188,
+      "j": 0.4,
+      "mode": "$l=3$, scalar",
+      "part": "im",
+      "published_const": -0.094812
+    },
+    {
+      "abs_diff": 1.5218218615775658e-05,
+      "diff": 1.5218218615775658e-05,
+      "exact_kerr": 0.4940447818,
+      "j": 0.6,
+      "mode": "$l=2$, axial",
+      "part": "re",
+      "published_const": 0.49406
+    },
+    {
+      "abs_diff": 4.7817813842443435e-06,
+      "diff": -4.7817813842443435e-06,
+      "exact_kerr": 0.4940447818,
+      "j": 0.6,
+      "mode": "$l=2$, polar",
+      "part": "re",
+      "published_const": 0.49404
+    },
+    {
+      "abs_diff": 1.969070513418991e-06,
+      "diff": -1.969070513418991e-06,
+      "exact_kerr": 0.7228019691,
+      "j": 0.6,
+      "mode": "$l=3$, axial",
+      "part": "re",
+      "published_const": 0.7228
+    },
+    {
+      "abs_diff": 7.803092948655e-05,
+      "diff": 7.803092948655e-05,
+      "exact_kerr": 0.7228019691,
+      "j": 0.6,
+      "mode": "$l=3$, polar",
+      "part": "re",
+      "published_const": 0.72288
+    },
+    {
+      "abs_diff": 3.7079949971596804e-06,
+      "diff": -3.7079949971596804e-06,
+      "exact_kerr": 0.617363708,
+      "j": 0.6,
+      "mode": "$l=2$, scalar",
+      "part": "re",
+      "published_const": 0.61736
+    },
+    {
+      "abs_diff": 5.532651109474429e-07,
+      "diff": -5.532651109474429e-07,
+      "exact_kerr": 0.8064405533,
+      "j": 0.6,
+      "mode": "$l=3$, scalar",
+      "part": "re",
+      "published_const": 0.80644
+    },
+    {
+      "abs_diff": 2.0216104089365583e-07,
+      "diff": 2.0216104089365583e-07,
+      "exact_kerr": -0.0837652022,
+      "j": 0.6,
+      "mode": "$l=2$, axial",
+      "part": "im",
+      "published_const": -0.083765
+    },
+    {
+      "abs_diff": 2.0216104089365583e-07,
+      "diff": 2.0216104089365583e-07,
+      "exact_kerr": -0.0837652022,
+      "j": 0.6,
+      "mode": "$l=2$, polar",
+      "part": "im",
+      "published_const": -0.083765
+    },
+    {
+      "abs_diff": 4.061350840356415e-08,
+      "diff": -4.061350840356415e-08,
+      "exact_kerr": -0.0872799594,
+      "j": 0.6,
+      "mode": "$l=3$, axial",
+      "part": "im",
+      "published_const": -0.08728
+    },
+    {
+      "abs_diff": 4.061350840356415e-08,
+      "diff": -4.061350840356415e-08,
+      "exact_kerr": -0.0872799594,
+      "j": 0.6,
+      "mode": "$l=3$, polar",
+      "part": "im",
+      "published_const": -0.08728
+    },
+    {
+      "abs_diff": 3.9583123931374864e-07,
+      "diff": 3.9583123931374864e-07,
+      "exact_kerr": -0.0912453958,
+      "j": 0.6,
+      "mode": "$l=2$, scalar",
+      "part": "im",
+      "published_const": -0.091245
+    },
+    {
+      "abs_diff": 1.428820166210487e-07,
+      "diff": 1.428820166210487e-07,
+      "exact_kerr": -0.0915011429,
+      "j": 0.6,
+      "mode": "$l=3$, scalar",
+      "part": "im",
+      "published_const": -0.091501
+    },
+    {
+      "abs_diff": 3.0250911297047267e-06,
+      "diff": 3.0250911297047267e-06,
+      "exact_kerr": 0.5860169749,
+      "j": 0.8,
+      "mode": "$l=2$, axial",
+      "part": "re",
+      "published_const": 0.58602
+    },
+    {
+      "abs_diff": 3.0250911297047267e-06,
+      "diff": 3.0250911297047267e-06,
+      "exact_kerr": 0.5860169749,
+      "j": 0.8,
+      "mode": "$l=2$, polar",
+      "part": "re",
+      "published_const": 0.58602
+    },
+    {
+      "abs_diff": 2.7531824599025256e-06,
+      "diff": -2.7531824599025256e-06,
+      "exact_kerr": 0.8067827532,
+      "j": 0.8,
+      "mode": "$l=3$, axial",
+      "part": "re",
+      "published_const": 0.80678
+    },
+    {
+      "abs_diff": 2.7531824599025256e-06,
+      "diff": -2.7531824599025256e-06,
+      "exact_kerr": 0.8067827532,
+      "j": 0.8,
+      "mode": "$l=3$, polar",
+      "part": "re",
+      "published_const": 0.80678
+    },
+    {
+      "abs_diff": 3.3826088652322284e-06,
+      "diff": -3.3826088652322284e-06,
+      "exact_kerr": 0.7068233826,
+      "j": 0.8,
+      "mode": "$l=2$, scalar",
+      "part": "re",
+      "published_const": 0.70682
+    },
+    {
+      "abs_diff": 2.9795408528210388e-06,
+      "diff": 2.9795408528210388e-06,
+      "exact_kerr": 0.8894770205,
+      "j": 0.8,
+      "mode": "$l=3$, scalar",
+      "part": "re",
+      "published_const": 0.88948
+    },
+    {
+      "abs_diff": 4.476439385836528e-07,
+      "diff": -4.476439385836528e-07,
+      "exact_kerr": -0.0756295524,
+      "j": 0.8,
+      "mode": "$l=2$, axial",
+      "part": "im",
+      "published_const": -0.07563
+    },
+    {
+      "abs_diff": 4.476439385836528e-07,
+      "diff": -4.476439385836528e-07,
+      "exact_kerr": -0.0756295524,
+      "j": 0.8,
+      "mode": "$l=2$, polar",
+      "part": "im",
+      "published_const": -0.07563
+    },
+    {
+      "abs_diff": 1.3812650101474588e-07,
+      "diff": -1.3812650101474588e-07,
+      "exact_kerr": -0.0790458619,
+      "j": 0.8,
+      "mode": "$l=3$, axial",
+      "part": "im",
+      "published_const": -0.079046
+    },
+    {
+      "abs_diff": 1.3812650101474588e-07,
+      "diff": -1.3812650101474588e-07,
+      "exact_kerr": -0.0790458619,
+      "j": 0.8,
+      "mode": "$l=3$, polar",
+      "part": "im",
+      "published_const": -0.079046
+    },
+    {
+      "abs_diff": 2.588718540641466e-07,
+      "diff": 2.588718540641466e-07,
+      "exact_kerr": -0.0815202589,
+      "j": 0.8,
+      "mode": "$l=2$, scalar",
+      "part": "im",
+      "published_const": -0.08152
+    },
+    {
+      "abs_diff": 4.102271756595277e-07,
+      "diff": -4.102271756595277e-07,
+      "exact_kerr": -0.0830905898,
+      "j": 0.8,
+      "mode": "$l=3$, scalar",
+      "part": "im",
+      "published_const": -0.083091
+    }
+  ],
+  "isospectrality_intercept_breaks": [
+    {
+      "axial": -0.088311,
+      "diff": -1.000000000001e-06,
+      "j": 0.2,
+      "l": 2,
+      "part": "im",
+      "polar": -0.08831
+    },
+    {
+      "axial": -0.086882,
+      "diff": -2.2999999999995246e-05,
+      "j": 0.4,
+      "l": 2,
+      "part": "im",
+      "polar": -0.086859
+    },
+    {
+      "axial": 0.49406,
+      "diff": 2.0000000000020002e-05,
+      "j": 0.6,
+      "l": 2,
+      "part": "re",
+      "polar": 0.49404
+    },
+    {
+      "axial": 0.7228,
+      "diff": -7.999999999996898e-05,
+      "j": 0.6,
+      "l": 3,
+      "part": "re",
+      "polar": 0.72288
+    }
+  ],
+  "max_const_err": {
+    "abs_diff": 0.00016612778928704053,
+    "diff": 0.00016612778928704053,
+    "exact_kerr": 0.4836438722,
+    "j": 0.0,
+    "mode": "$l=2$, scalar",
+    "part": "re",
+    "published_const": 0.48381
+  },
+  "nonzero_odd_fit_entries": [
+    {
+      "j": 0.0,
+      "mode": "$l=2$, axial",
+      "part": "re",
+      "term": "$C_{\\xi^3}$",
+      "value": -0.05562
+    },
+    {
+      "j": 0.0,
+      "mode": "$l=2$, polar",
+      "part": "re",
+      "term": "$C_{\\xi^3}$",
+      "value": 0.21673
+    },
+    {
+      "j": 0.0,
+      "mode": "$l=3$, axial",
+      "part": "re",
+      "term": "$C_{\\xi^3}$",
+      "value": -0.82486
+    },
+    {
+      "j": 0.0,
+      "mode": "$l=3$, polar",
+      "part": "re",
+      "term": "$C_{\\xi^3}$",
+      "value": 3.29484
+    },
+    {
+      "j": 0.0,
+      "mode": "$l=3$, scalar",
+      "part": "re",
+      "term": "$C_{\\xi^3}$",
+      "value": -3.48822
+    },
+    {
+      "j": 0.0,
+      "mode": "$l=2$, axial",
+      "part": "im",
+      "term": "$C_{\\xi}$",
+      "value": 0.00019122
+    },
+    {
+      "j": 0.0,
+      "mode": "$l=2$, axial",
+      "part": "im",
+      "term": "$C_{\\xi^3}$",
+      "value": 0.058767
+    },
+    {
+      "j": 0.0,
+      "mode": "$l=2$, axial",
+      "part": "im",
+      "term": "$C_{\\xi^5}$",
+      "value": -1.40519
+    },
+    {
+      "j": 0.0,
+      "mode": "$l=2$, polar",
+      "part": "im",
+      "term": "$C_{\\xi}$",
+      "value": -0.002298
+    },
+    {
+      "j": 0.0,
+      "mode": "$l=2$, polar",
+      "part": "im",
+      "term": "$C_{\\xi^3}$",
+      "value": -0.61401
+    },
+    {
+      "j": 0.0,
+      "mode": "$l=3$, axial",
+      "part": "im",
+      "term": "$C_{\\xi}$",
+      "value": -0.0004551
+    },
+    {
+      "j": 0.0,
+      "mode": "$l=3$, axial",
+      "part": "im",
+      "term": "$C_{\\xi^3}$",
+      "value": -0.30585
+    },
+    {
+      "j": 0.0,
+      "mode": "$l=3$, axial",
+      "part": "im",
+      "term": "$C_{\\xi^5}$",
+      "value": -3.62043
+    },
+    {
+      "j": 0.0,
+      "mode": "$l=3$, polar",
+      "part": "im",
+      "term": "$C_{\\xi}$",
+      "value": -0.0010525
+    },
+    {
+      "j": 0.0,
+      "mode": "$l=3$, polar",
+      "part": "im",
+      "term": "$C_{\\xi^3}$",
+      "value": 0.26903
+    },
+    {
+      "j": 0.0,
+      "mode": "$l=2$, scalar",
+      "part": "im",
+      "term": "$C_{\\xi^3}$",
+      "value": -0.41625
+    },
+    {
+      "j": 0.0,
+      "mode": "$l=3$, scalar",
+      "part": "im",
+      "term": "$C_{\\xi^3}$",
+      "value": -1.11991
+    },
+    {
+      "j": 0.2,
+      "mode": "$l=2$, axial",
+      "part": "re",
+      "term": "$C_{\\xi}$",
+      "value": 0.0040144
+    },
+    {
+      "j": 0.2,
+      "mode": "$l=2$, axial",
+      "part": "re",
+      "term": "$C_{\\xi^3}$",
+      "value": 0.63326
+    },
+    {
+      "j": 0.2,
+      "mode": "$l=3$, axial",
+      "part": "re",
+      "term": "$C_{\\xi^3}$",
+      "value": -0.88789
+    },
+    {
+      "j": 0.2,
+      "mode": "$l=3$, polar",
+      "part": "re",
+      "term": "$C_{\\xi^3}$",
+      "value": 3.17165
+    },
+    {
+      "j": 0.2,
+      "mode": "$l=2$, scalar",
+      "part": "re",
+      "term": "$C_{\\xi}$",
+      "value": 0.011722
+    },
+    {
+      "j": 0.2,
+      "mode": "$l=2$, axial",
+      "part": "im",
+      "term": "$C_{\\xi}$",
+      "value": 0.00059332
+    },
+    {
+      "j": 0.2,
+      "mode": "$l=2$, axial",
+      "part": "im",
+      "term": "$C_{\\xi^3}$",
+      "value": 0.12699
+    },
+    {
+      "j": 0.2,
+      "mode": "$l=2$, polar",
+      "part": "im",
+      "term": "$C_{\\xi}$",
+      "value": -0.001807
+    },
+    {
+      "j": 0.2,
+      "mode": "$l=2$, polar",
+      "part": "im",
+      "term": "$C_{\\xi^3}$",
+      "value": -0.4325
+    },
+    {
+      "j": 0.2,
+      "mode": "$l=3$, axial",
+      "part": "im",
+      "term": "$C_{\\xi^3}$",
+      "value": -0.079903
+    },
+    {
+      "j": 0.2,
+      "mode": "$l=3$, polar",
+      "part": "im",
+      "term": "$C_{\\xi}$",
+      "value": -0.0019111
+    },
+    {
+      "j": 0.2,
+      "mode": "$l=2$, scalar",
+      "part": "im",
+      "term": "$C_{\\xi^3}$",
+      "value": -0.438
+    },
+    {
+      "j": 0.2,
+      "mode": "$l=3$, scalar",
+      "part": "im",
+      "term": "$C_{\\xi^3}$",
+      "value": -0.45123
+    },
+    {
+      "j": 0.4,
+      "mode": "$l=2$, axial",
+      "part": "re",
+      "term": "$C_{\\xi^3}$",
+      "value": 0.05797
+    },
+    {
+      "j": 0.4,
+      "mode": "$l=2$, polar",
+      "part": "re",
+      "term": "$C_{\\xi^5}$",
+      "value": -10.3132
+    },
+    {
+      "j": 0.4,
+      "mode": "$l=3$, axial",
+      "part": "re",
+      "term": "$C_{\\xi^3}$",
+      "value": -1.751
+    },
+    {
+      "j": 0.4,
+      "mode": "$l=3$, polar",
+      "part": "re",
+      "term": "$C_{\\xi^3}$",
+      "value": 4.30287
+    },
+    {
+      "j": 0.4,
+      "mode": "$l=3$, scalar",
+      "part": "re",
+      "term": "$C_{\\xi^3}$",
+      "value": -3.21421
+    },
+    {
+      "j": 0.4,
+      "mode": "$l=2$, axial",
+      "part": "im",
+      "term": "$C_{\\xi^3}$",
+      "value": 0.19278
+    },
+    {
+      "j": 0.4,
+      "mode": "$l=2$, polar",
+      "part": "im",
+      "term": "$C_{\\xi^3}$",
+      "value": 0.21001
+    },
+    {
+      "j": 0.4,
+      "mode": "$l=3$, axial",
+      "part": "im",
+      "term": "$C_{\\xi^3}$",
+      "value": -0.072521
+    },
+    {
+      "j": 0.4,
+      "mode": "$l=3$, polar",
+      "part": "im",
+      "term": "$C_{\\xi}$",
+      "value": -0.0012312
+    },
+    {
+      "j": 0.4,
+      "mode": "$l=2$, scalar",
+      "part": "im",
+      "term": "$C_{\\xi^3}$",
+      "value": 0.11121
+    },
+    {
+      "j": 0.6,
+      "mode": "$l=2$, polar",
+      "part": "re",
+      "term": "$C_{\\xi^3}$",
+      "value": 4.14472
+    },
+    {
+      "j": 0.6,
+      "mode": "$l=3$, axial",
+      "part": "re",
+      "term": "$C_{\\xi^3}$",
+      "value": -8.34835
+    },
+    {
+      "j": 0.6,
+      "mode": "$l=3$, polar",
+      "part": "re",
+      "term": "$C_{\\xi^3}$",
+      "value": 5.65631
+    },
+    {
+      "j": 0.6,
+      "mode": "$l=3$, scalar",
+      "part": "re",
+      "term": "$C_{\\xi^3}$",
+      "value": -7.49936
+    },
+    {
+      "j": 0.6,
+      "mode": "$l=2$, axial",
+      "part": "im",
+      "term": "$C_{\\xi^3}$",
+      "value": 1.13554
+    },
+    {
+      "j": 0.6,
+      "mode": "$l=2$, polar",
+      "part": "im",
+      "term": "$C_{\\xi^3}$",
+      "value": -0.67965
+    },
+    {
+      "j": 0.6,
+      "mode": "$l=3$, scalar",
+      "part": "im",
+      "term": "$C_{\\xi}$",
+      "value": -0.0040743
+    },
+    {
+      "j": 0.6,
+      "mode": "$l=3$, scalar",
+      "part": "im",
+      "term": "$C_{\\xi^3}$",
+      "value": -0.94078
+    },
+    {
+      "j": 0.8,
+      "mode": "$l=2$, axial",
+      "part": "re",
+      "term": "$C_{\\xi}$",
+      "value": 0.0095338
+    },
+    {
+      "j": 0.8,
+      "mode": "$l=2$, axial",
+      "part": "re",
+      "term": "$C_{\\xi^3}$",
+      "value": -12.4504
+    },
+    {
+      "j": 0.8,
+      "mode": "$l=2$, polar",
+      "part": "re",
+      "term": "$C_{\\xi^3}$",
+      "value": 23.1094
+    },
+    {
+      "j": 0.8,
+      "mode": "$l=3$, axial",
+      "part": "re",
+      "term": "$C_{\\xi^3}$",
+      "value": 23.5558
+    },
+    {
+      "j": 0.8,
+      "mode": "$l=3$, polar",
+      "part": "re",
+      "term": "$C_{\\xi^3}$",
+      "value": -40.7329
+    },
+    {
+      "j": 0.8,
+      "mode": "$l=3$, polar",
+      "part": "re",
+      "term": "$C_{\\xi^5}$",
+      "value": -1177.98
+    },
+    {
+      "j": 0.8,
+      "mode": "$l=2$, scalar",
+      "part": "re",
+      "term": "$C_{\\xi^3}$",
+      "value": -44.4424
+    },
+    {
+      "j": 0.8,
+      "mode": "$l=2$, scalar",
+      "part": "re",
+      "term": "$C_{\\xi^5}$",
+      "value": -2462.09
+    },
+    {
+      "j": 0.8,
+      "mode": "$l=3$, scalar",
+      "part": "re",
+      "term": "$C_{\\xi^3}$",
+      "value": 53.7799
+    },
+    {
+      "j": 0.8,
+      "mode": "$l=3$, scalar",
+      "part": "re",
+      "term": "$C_{\\xi^5}$",
+      "value": 2240.56
+    },
+    {
+      "j": 0.8,
+      "mode": "$l=2$, axial",
+      "part": "im",
+      "term": "$C_{\\xi^3}$",
+      "value": -5.41865
+    },
+    {
+      "j": 0.8,
+      "mode": "$l=2$, polar",
+      "part": "im",
+      "term": "$C_{\\xi}$",
+      "value": 0.0043261
+    },
+    {
+      "j": 0.8,
+      "mode": "$l=2$, polar",
+      "part": "im",
+      "term": "$C_{\\xi^3}$",
+      "value": 8.40446
+    },
+    {
+      "j": 0.8,
+      "mode": "$l=3$, polar",
+      "part": "im",
+      "term": "$C_{\\xi^3}$",
+      "value": -9.84932
+    },
+    {
+      "j": 0.8,
+      "mode": "$l=3$, polar",
+      "part": "im",
+      "term": "$C_{\\xi^5}$",
+      "value": -493.866
+    },
+    {
+      "j": 0.8,
+      "mode": "$l=2$, scalar",
+      "part": "im",
+      "term": "$C_{\\xi^3}$",
+      "value": 67.95
+    },
+    {
+      "j": 0.8,
+      "mode": "$l=2$, scalar",
+      "part": "im",
+      "term": "$C_{\\xi^5}$",
+      "value": 2939.41
+    },
+    {
+      "j": 0.8,
+      "mode": "$l=3$, scalar",
+      "part": "im",
+      "term": "$C_{\\xi^5}$",
+      "value": 41.0615
+    }
+  ],
+  "nonzero_odd_fit_entries_count": 66,
+  "sympy_edgb_odd_xi3_coeff": "-2*c*c2",
+  "upstream_typos": [
+    {
+      "arxiv": "2405.12280",
+      "line": 266,
+      "note": "Text states 'degree seven' while indexing coefficients w_{j=0,...,8} (9 coefficients = degree 8)."
+    },
+    {
+      "arxiv": "2405.12280",
+      "line": 275,
+      "note": "Table I axial j=0 prints Im(w_0) uncertainty 0.00686713 equal to Im(w_0) = 0.00686713 itself (100% relative uncertainty)."
+    },
+    {
+      "arxiv": "2412.09377",
+      "lines": "169,178,189,200",
+      "note": "Boundary conditions write \\phi (azimuthal coordinate) instead of \\varphi (scalar field)."
+    },
+    {
+      "arxiv": "2412.09377",
+      "line": 205,
+      "note": "Prints g_{tt}(r,\\theta) \\approx 1 - 2M/r, opposite sign to line element ds^2 = -f dt^2 + ... (Eq. 2.7), which gives g_{tt} \\approx -1 + 2M/r."
+    },
+    {
+      "arxiv": "2412.09377",
+      "lines": "369-382",
+      "note": "Horizon factor writes exp(-i(\\omega - 2\\Omega_H)R^*), hardcoding M_z=2 rather than general M_z\\Omega_H."
+    },
+    {
+      "arxiv": "2412.09377",
+      "line": 386,
+      "note": "Prints \\Omega_H = sqrt(M^2 - 4 r_H^2)/(2M(M+2r_H)), which is the Kerr quasi-isotropic expression rather than general EsGB \\Omega_H = \\omega_H / r_H."
+    },
+    {
+      "arxiv": "2509.07061",
+      "lines": "183,188",
+      "note": "With \\zeta = \\alpha^2/M^4 and \\varphi = \\zeta^{1/2} \\varphi^{(1/2)}, dividing \\Box\\varphi + \\alpha Q = 0 by \\zeta^{1/2} yields \\Box^{(0)}\\varphi^{(1/2)} + M^2 Q^{(0)} = 0 (printed with \\zeta^{1/2} instead of M^2, matching only at M=1 and wrong power of \\zeta)."
+    }
+  ]
+}
